@@ -1,1 +1,2 @@
-gcc "$0" -pthread -o solution && ./solution
+#!/bin/bash
+gcc "$1" -pthread -o solution && ./solution
